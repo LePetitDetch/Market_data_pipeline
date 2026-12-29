@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Secrets
+.env
+
+# Data and warehouse (regenerable)
+data/
+warehouse/
+
+# dbt
+target/
+logs/
+dbt_packages/
+
+# Dagster local storage
+.dagster/

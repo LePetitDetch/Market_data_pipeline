@@ -1,0 +1,9 @@
+requests
+python-dotenv
+pandas
+duckdb
+dbt-duckdb
+dagster
+dagster-webserver
+dagster-dbt
+pytest
