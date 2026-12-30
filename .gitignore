@@ -16,3 +16,5 @@ dbt_packages/
 
 # Dagster local storage
 .dagster/
+# Python packaging
+*.egg-info/
