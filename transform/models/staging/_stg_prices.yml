@@ -1,0 +1,18 @@
+version: 2
+
+models:
+  - name: stg_prices
+    description: Daily prices, typed and deduplicated, one row per stock and trading day.
+    columns:
+      - name: symbol
+        data_tests:
+          - not_null
+      - name: trading_date
+        data_tests:
+          - not_null
+      - name: close_price
+        data_tests:
+          - not_null
+      - name: volume
+        data_tests:
+          - not_null

@@ -1,0 +1,15 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: raw
+    tables:
+      - name: time_series
+        description: >
+          Daily stock prices exactly as sent by the Twelve Data API,
+          one row per stock, trading day and extraction date. All price
+          fields are stored as text.
+        loaded_at_field: loaded_at
+        freshness:
+          warn_after: {count: 3, period: day}
+          error_after: {count: 5, period: day}

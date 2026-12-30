@@ -18,3 +18,6 @@ dbt_packages/
 .dagster/
 # Python packaging
 *.egg-info/
+
+# dbt user file
+.user.yml
